@@ -1,0 +1,13 @@
+name = "Thumbpack 3"
+author = "jack"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8eb6b0c75d83f9c598bbcf8b597a02e6f7089817bed01be51e21ee1d35916e59"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.233"
